@@ -1,0 +1,317 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+	font-family: "Open Sans", sans-serif;
+}
+/* section 1*/
+.section-one{
+	background-color:#ff4d00;
+	padding:10px 0px;
+}
+
+/* section 2*/
+.section-two{
+	background-color:black;
+	padding:5px 0px;
+}
+.loan-two{
+	background-color:#ff4d00;
+	color:white;
+	padding:2px 10px;
+}
+a.nav-link{
+	color:white;
+}
+a.nav-link:hover{
+	color:#ff4d00;
+}
+/* section 3*/
+.section-three{
+	background-image:url("service3.jpg");
+	background-position:center;
+	background-repeat:no-repeat;
+	background-size:cover;
+	overflow:hidden;
+	object-fit:cover;
+	width:100%;
+	min-height:550px;
+	height:100%;
+}
+.sect-three{
+	text-align:center;
+}
+.sect-three i{
+	font-size:70px;
+	color:#ff4d00;
+}
+/*section 4*/
+.section-four{
+	padding:30px 0px;
+}
+.section-four h1{
+	color:#ff4d00;
+	font-size:51px;
+	margin-bottom:20px;
+	text-align:center;
+}
+.sub-four img{
+	width:100%;
+	min-height:350px;
+	height:100%;
+	object-fit:cover;
+}
+
+.sb-four p{
+	font-size:17px;
+}
+.ub-four{
+	background-color:black;
+}
+.ub-four h2{
+	color:#ff4d00;
+	
+}
+.ub-four p{
+	color:white;
+	font-size:17px;
+}
+/*section 5*/
+.sub-five {
+	padding:10px 0px 40px 0px;
+}
+.sub-five h1{
+	text-align:center;
+	margin-bottom:30px;
+	color:#ff4d00;
+}
+.un-five img{
+	border-radius:50%;
+	
+}
+.un-five h3{
+	color:#ff4d00;
+	text-align:center;
+	margin:20px 0px;
+}
+.media-five{
+	text-align:center;
+}
+.media-five a{
+	color:black;
+	text-decoration:none;
+	margin:0px 10px;
+	font-size:25px;
+}
+/* section 10*/
+.section-ten{
+	background-color:black;
+	padding:30px 0px;
+	
+}
+.un-ten{
+	text-align:center;
+}
+.un-ten h1{
+	font-weight:400;
+}
+.sub-ten h1{
+	font-weight:400;
+}
+.un-ten p{
+	font-weight:300;
+}
+.sub-ten h1{
+	font-weight:400;
+}
+.email {
+    width: 300px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #fff;
+	margin:0px auto;
+}
+.email input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 14px;
+}
+.icon-mail {
+    width: 50px;
+    height: 100%;
+    background-color: #ff4d00;
+}
+.icon-mail img {
+    width: 20px;
+	padding:14px 0px;
+}
+.sub-ten p{
+	margin-bottom:11px;
+}
+.color{
+	color:#ff4d00;
+}
+@media (min-width:320px) and (max-width:767px){
+
+/* section 3*/
+.section-three{
+	min-height:188px!important;
+	height:100%;
+}
+.sect-three i{
+	font-size:50px;
+}
+/*section 4*/
+.section-four{
+	padding:30px 10px;
+}
+.section-four h1{
+	font-size:35px;
+}
+.sub-four img{
+	min-height:180px;
+	height:100%;
+}
+.sb-four{
+	text-align:center;
+	padding:10px 0px;
+}
+.sb-four p{
+	font-size:13px;
+}
+.ub-four{
+	text-align:center;
+	padding:10px;
+}
+.ub-four p{
+	font-size:13px!important;
+}
+/*section 5*/
+.sub-five {
+	padding:10px 10px 20px 10px;
+}
+.sub-five h1{
+}
+.un-five img{
+	border-radius:50%;
+	height:269px!important;
+	
+}
+.un-five h3{
+	color:#ff4d00;
+	text-align:center;
+	margin:20px 0px;
+}
+.media-five{
+	text-align:center;
+	margin-bottom:20px;
+}
+.media-five a{
+	color:black;
+	text-decoration:none;
+	margin:0px 10px;
+	font-size:25px;
+}
+/* section 10*/
+.section-ten{
+	padding:30px 10px;	
+}
+.un-ten{
+	text-align:center;
+}
+.un-ten h1{
+	font-size:24px;
+}
+.sub-ten{
+	margin-top:20px;
+	text-align:center;
+}
+.un-ten p{
+	font-size:16px;
+}
+.sub-ten h1{
+	font-size:24px;
+}
+.email {
+    width: 220px;
+}
+.sub-ten p{
+	font-size:16px;
+	font-weight:300;
+}
+
+}
+
+@media (min-width:768px) and (max-width:992px){
+/* section 2*/
+.sect-two a{
+	font-size:18px;
+}
+.loan-two{
+	font-size:18px;
+}
+a.nav-link{
+	font-size:15px;
+}
+/* section 3*/
+.section-three{
+	min-height:449px!important;
+	height:100%;
+}
+.sect-three i{
+	font-size:60px;
+}
+/*section 4*/
+.section-four{
+	padding:30px 10px;
+}
+.section-four h1{
+	font-size:35px;
+}
+.sub-four img{
+	width:100%!important;
+	object-fit:cover!important;
+}
+.sb-four p{
+	font-size:13px;
+}
+.ub-four{
+	background-color:black;	
+}
+.ub-four p{
+	color:white;
+	font-size:13px;
+}
+/*section 5*/
+.un-five img{
+	border-radius:50%;
+	height:196px!important;
+	
+}
+
+/* section 10*/
+
+.un-ten h1{
+	font-size:20px;
+}
+.sub-ten{
+	margin-top:0px;
+	
+}
+.un-ten p{
+	font-size:14px;
+}
+.sub-ten h1{
+	font-size:20px;
+}
+.email{
+	width:160px;
+}
+.sub-ten p{
+	font-size:14px;
+	font-weight:300;	
+}	
+}

@@ -1,0 +1,381 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+	font-family: "Open Sans", sans-serif;
+}
+/* section 1*/
+.section-one{
+	background-color:#ff4d00;
+	padding:10px 0px;
+}
+/* section 2*/
+.section-two{
+	background-color:black;
+	padding:5px 0px;
+}
+.loan-two{
+	background-color:#ff4d00;
+	color:white;
+	padding:2px 10px;
+}
+a.nav-link{
+	color:white;
+}
+a.nav-link:hover{
+	color:#ff4d00;
+}
+/* section 3*/
+.section-three{
+	background-image:url("cm.png");
+	background-position:center;
+	background-repeat:no-repeat;
+	background-size:cover;
+	overflow:hidden;
+	object-fit:cover;
+	width:100%;
+	min-height:550px;
+	height:100%;
+}
+.sect-three{
+	text-align:center;
+}
+.sect-three h1{
+	font-size:47px;
+	margin-bottom:10px;
+}
+.sect-three p{
+	font-size:20px;
+	margin-bottom:30px;
+}
+.personal{
+	color:#ff4d00;
+}
+.btn-three a{
+	text-decoration:none;
+	color:white;
+	border:1px solid #ff4d00;
+	padding:5px 20px;
+}
+/* section 4*/
+.section-four{
+	padding:40px 0px;
+}
+.section-four h1{
+	text-align:center;
+	color:#ff4d00;
+	margin-bottom:30px;
+}
+.sect-four{
+	background-image:url("cm1.png");
+	background-position:center;
+	background-repeat:no-repeat;
+	background-size:cover;
+	overflow:hidden;
+	object-fit:cover;
+	width:100%;
+	min-height:550px;
+	height:100%;
+}
+.cont-four{
+	width:90%;
+}
+h6.text-white{
+	font-weight:400;
+}
+.ab-four label{
+	margin-top:10px;
+	font-weight:400;
+}
+.ab-four input{
+	background-color:transparent;
+	border:1px solid white;
+	width:80%;
+}
+.ab-four textarea{
+	background-color:transparent;
+	border:1px solid white;
+	width:80%;
+}
+.btn-four{
+	margin-top:30px;
+}
+.btn-four a{
+	text-decoration:none;
+	border:1px solid white;
+	color:white;
+	padding:5px 10px;
+	font-weight:400;
+}
+.sub-four{
+	background-color:white;
+	padding:20px 10px;
+}
+.sub-four h5{
+	color:#fe611c;
+	font-size:20px;
+}
+.un-four{
+	margin-left:20px;
+}
+.un-four h2{
+	display:inline-block;
+	font-size:15px;
+}
+.un-four p{
+	color:#fd9468;
+	font-size:12px;
+}
+.btnn-four{
+	margin-left:50px;
+}
+.btnn-four a{
+	text-decoration:none;
+	border:1px solid #fe611c;
+	color:#fd9468;
+	padding:5px 20px;
+}
+
+/* section 10*/
+.section-ten{
+	background-color:black;
+	padding:30px 0px;
+	
+}
+.un-ten{
+	text-align:center;
+}
+.un-ten h1{
+	font-weight:400;
+}
+.sub-ten h1{
+	font-weight:400;
+}
+.un-ten p{
+	font-weight:300;
+}
+.sub-ten h1{
+	font-weight:400;
+}
+.email {
+    width: 300px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #fff;
+	margin:0 auto;
+}
+
+.email input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 14px;
+}
+.icon-mail {
+    width: 50px;
+    height: 100%;
+    background-color: #ff4d00;
+}
+.icon-mail img {
+    width: 20px;
+	padding:14px 0px;
+}
+.sub-ten p{
+	margin-bottom:11px;
+}
+.color{
+	color:#ff4d00;
+}
+@media (min-width:320px) and (max-width:767px){
+/* section 3 */
+.section-three{
+	min-height:270px;
+	height:100%;
+}
+.sect-three{
+	text-align:center;
+}
+.sect-three h1{
+	font-size:25px;
+	
+}
+.sect-three p{
+	font-size:15px;
+}
+.personal{
+	color:#ff4d00;
+}
+.btn-three a{
+	font-size:15px;
+}
+/* section 4*/
+.sect-four{
+	padding-bottom:20px;
+}
+h6.text-white{
+	font-weight:400;
+	margin-top:20px;
+}
+.ab-four{
+	text-align:center;
+}
+
+.btn-four{
+	text-align:center;
+	margin-bottom:20px;
+}
+
+.sub-four{
+	text-align:center;
+	background-color:white;
+	padding:20px 10px;
+}
+.sub-four h5{
+	font-size:15px;
+}
+.un-four{
+	margin-left:0px;
+}
+.un-four h2{
+	display:inline-block;
+	font-size:13px;
+}
+
+.btnn-four{
+	margin-left:0px;
+}
+.btnn-four a{
+	font-size:13px;
+}
+/* section 10*/
+.section-ten{
+	padding:30px 10px;	
+}
+.un-ten{
+	text-align:center;
+}
+.un-ten h1{
+	font-size:24px;
+}
+.sub-ten{
+	margin-top:20px;
+	text-align:center;
+}
+.un-ten p{
+	font-size:16px;
+}
+.sub-ten h1{
+	font-size:24px;
+}
+.email {
+    width: 220px;
+}
+.sub-ten p{
+	font-size:16px;
+	font-weight:300;
+}	
+}
+@media (min-width:768px) and (max-width:992px){
+/* section 2*/
+.sect-two a{
+	font-size:18px;
+}
+.loan-two{
+	font-size:18px;
+}
+a.nav-link{
+	font-size:15px;
+}
+/* section 3*/
+.section-three{
+	min-height:400px;
+	height:100%;
+}
+.sect-three h1{
+	font-size:35px;
+}
+.sect-three p{
+	font-size:16px;
+	
+}
+.btn-three a{
+	font-size:16px;
+}
+/* section 4*/
+.section-four h1{
+	text-align:center;
+	margin-bottom:30px;
+}
+.sect-four{
+	min-height:418px;
+	height:100%;
+}
+.cont-four{
+	width:95%;
+}
+h6.text-white{
+	font-size:14px;
+}
+.ab-four label{
+	font-size:13px;
+}
+
+.btn-four{
+	margin-top:30px;
+}
+.btn-four a{
+	font-size:13px;
+}
+
+.sub-four h5{
+	font-size:13px;
+}
+.un-four{
+	margin-left:20px;
+}
+.un-four h2{
+
+	font-size:14px;
+}
+.un-four p{
+	font-size:11px;
+	
+}
+.un-four br{
+	display:none;
+}
+.btnn-four {
+    margin-left:0px;
+}
+.btnn-four{
+	text-align:center;
+}
+.btnn-four a{
+	font-size:12px;
+	
+}
+/* section 10*/
+
+.un-ten h1{
+	font-size:20px;
+}
+.sub-ten{
+	margin-top:0px;
+	
+}
+.un-ten p{
+	font-size:14px;
+}
+.sub-ten h1{
+	font-size:20px;
+}
+.email{
+	width:160px;
+}
+.sub-ten p{
+	font-size:14px;
+	font-weight:300;	
+}		
+}
